@@ -42,3 +42,32 @@ terraform.rc
 # Optional: ignore plan files saved before destroying Terraform configuration
 # Uncomment the line below if you want to ignore planout files.
 # planout
+
+# Private project state
+STATE.md
+
+# Credentials and environment variables
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+
+# Terraform sensitive artifacts
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+!*.tfvars.example
+.terraform/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Private experiment artifacts
+*.log
+reports/raw/
+reports/private/

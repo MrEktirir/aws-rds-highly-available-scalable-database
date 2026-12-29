@@ -1,0 +1,30 @@
+aws_region   = "eu-central-1"
+aws_profile  = "rds-ha-scalable"
+project_name = "rds-ha-scalable"
+
+availability_zones = [
+  "eu-central-1a",
+  "eu-central-1b"
+]
+
+vpc_cidr           = "10.0.0.0/16"
+public_subnet_cidr = "10.0.1.0/24"
+
+private_subnet_cidrs = [
+  "10.0.2.0/24",
+  "10.0.3.0/24"
+]
+
+runner_instance_type   = "t4g.small"
+db_instance_class      = "db.t4g.small"
+replica_instance_class = "db.t4g.small"
+
+db_engine_version   = "16.16"
+db_allocated_storage = 20
+
+db_name            = "jlis"
+db_master_username = "dbadmin"
+
+enable_multi_az     = false
+enable_read_replica = false
+enable_rds_proxy    = false

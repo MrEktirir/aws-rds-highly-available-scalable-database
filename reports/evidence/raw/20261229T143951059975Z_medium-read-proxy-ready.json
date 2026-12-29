@@ -1,0 +1,39 @@
+{
+  "label": "medium-read-proxy-ready",
+  "started_at": "2026-12-29T14:39:51.059975+00:00",
+  "configuration": {
+    "workload": "read",
+    "mode": "proxy",
+    "target": "primary",
+    "concurrency": 10,
+    "duration": 10,
+    "pool_size": 10,
+    "label": "medium-read-proxy-ready"
+  },
+  "elapsed_seconds": 10.083,
+  "successful_transactions": 854,
+  "failed_transactions": 0,
+  "tps": 84.7,
+  "error_rate_pct": 0.0,
+  "transaction_latency": {
+    "count": 854,
+    "mean_ms": 116.035,
+    "p50_ms": 102.787,
+    "p95_ms": 197.531,
+    "p99_ms": 478.394,
+    "max_ms": 594.458
+  },
+  "connection_acquisition": {
+    "count": 854,
+    "mean_ms": 85.63,
+    "p50_ms": 78.401,
+    "p95_ms": 117.04,
+    "p99_ms": 352.919,
+    "max_ms": 528.464
+  },
+  "errors": {},
+  "runner": {
+    "mean_cpu_pct": 87.5,
+    "max_memory_pct": 23.8
+  }
+}

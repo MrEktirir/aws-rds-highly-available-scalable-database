@@ -1,0 +1,39 @@
+{
+  "label": "smoke-test",
+  "started_at": "2026-12-29T12:39:25.551539+00:00",
+  "configuration": {
+    "workload": "read",
+    "mode": "persistent",
+    "target": "primary",
+    "concurrency": 1,
+    "duration": 10,
+    "pool_size": 10,
+    "label": "smoke-test"
+  },
+  "elapsed_seconds": 10.002,
+  "successful_transactions": 3923,
+  "failed_transactions": 0,
+  "tps": 392.219,
+  "error_rate_pct": 0.0,
+  "transaction_latency": {
+    "count": 3923,
+    "mean_ms": 2.546,
+    "p50_ms": 2.43,
+    "p95_ms": 2.854,
+    "p99_ms": 4.348,
+    "max_ms": 67.671
+  },
+  "connection_acquisition": {
+    "count": 1,
+    "mean_ms": 63.643,
+    "p50_ms": 63.643,
+    "p95_ms": 63.643,
+    "p99_ms": 63.643,
+    "max_ms": 63.643
+  },
+  "errors": {},
+  "runner": {
+    "mean_cpu_pct": 9.92,
+    "max_memory_pct": 21.2
+  }
+}

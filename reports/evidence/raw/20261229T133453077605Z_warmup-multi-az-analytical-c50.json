@@ -1,0 +1,39 @@
+{
+  "label": "warmup-multi-az-analytical-c50",
+  "started_at": "2026-12-29T13:34:53.077605+00:00",
+  "configuration": {
+    "workload": "read",
+    "mode": "persistent",
+    "target": "primary",
+    "concurrency": 50,
+    "duration": 10,
+    "pool_size": 10,
+    "label": "warmup-multi-az-analytical-c50"
+  },
+  "elapsed_seconds": 10.073,
+  "successful_transactions": 18007,
+  "failed_transactions": 0,
+  "tps": 1787.626,
+  "error_rate_pct": 0.0,
+  "transaction_latency": {
+    "count": 18007,
+    "mean_ms": 27.832,
+    "p50_ms": 22.763,
+    "p95_ms": 39.957,
+    "p99_ms": 65.92,
+    "max_ms": 1618.104
+  },
+  "connection_acquisition": {
+    "count": 50,
+    "mean_ms": 1320.542,
+    "p50_ms": 1432.25,
+    "p95_ms": 1562.705,
+    "p99_ms": 1576.51,
+    "max_ms": 1576.51
+  },
+  "errors": {},
+  "runner": {
+    "mean_cpu_pct": 68.4,
+    "max_memory_pct": 23.9
+  }
+}

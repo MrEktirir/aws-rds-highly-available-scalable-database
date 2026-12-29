@@ -1,0 +1,39 @@
+{
+  "label": "baseline-read-c1",
+  "started_at": "2026-12-29T12:42:01.382591+00:00",
+  "configuration": {
+    "workload": "read",
+    "mode": "persistent",
+    "target": "primary",
+    "concurrency": 1,
+    "duration": 30,
+    "pool_size": 10,
+    "label": "baseline-read-c1"
+  },
+  "elapsed_seconds": 30.002,
+  "successful_transactions": 11583,
+  "failed_transactions": 0,
+  "tps": 386.076,
+  "error_rate_pct": 0.0,
+  "transaction_latency": {
+    "count": 11583,
+    "mean_ms": 2.586,
+    "p50_ms": 2.523,
+    "p95_ms": 2.928,
+    "p99_ms": 3.745,
+    "max_ms": 69.863
+  },
+  "connection_acquisition": {
+    "count": 1,
+    "mean_ms": 65.857,
+    "p50_ms": 65.857,
+    "p95_ms": 65.857,
+    "p99_ms": 65.857,
+    "max_ms": 65.857
+  },
+  "errors": {},
+  "runner": {
+    "mean_cpu_pct": 10.07,
+    "max_memory_pct": 20.8
+  }
+}

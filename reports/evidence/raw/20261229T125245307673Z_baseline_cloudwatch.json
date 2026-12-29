@@ -1,0 +1,1170 @@
+{
+  "target": "primary",
+  "start": "2026-12-29T12:41:48+00:00",
+  "end": "2026-12-29T12:52:42+00:00",
+  "metrics": {
+    "CPUUtilization": [
+      {
+        "Timestamp": "2026-12-29 12:41:00+00:00",
+        "Average": 5.416666666666667,
+        "Minimum": 5.416666666666667,
+        "Maximum": 5.416666666666667,
+        "Unit": "Percent"
+      },
+      {
+        "Timestamp": "2026-12-29 12:42:00+00:00",
+        "Average": 20.958731003292208,
+        "Minimum": 20.958731003292208,
+        "Maximum": 20.958731003292208,
+        "Unit": "Percent"
+      },
+      {
+        "Timestamp": "2026-12-29 12:43:00+00:00",
+        "Average": 46.150890440709674,
+        "Minimum": 46.150890440709674,
+        "Maximum": 46.150890440709674,
+        "Unit": "Percent"
+      },
+      {
+        "Timestamp": "2026-12-29 12:44:00+00:00",
+        "Average": 51.143260996092124,
+        "Minimum": 51.143260996092124,
+        "Maximum": 51.143260996092124,
+        "Unit": "Percent"
+      },
+      {
+        "Timestamp": "2026-12-29 12:45:00+00:00",
+        "Average": 39.16311701327988,
+        "Minimum": 39.16311701327988,
+        "Maximum": 39.16311701327988,
+        "Unit": "Percent"
+      },
+      {
+        "Timestamp": "2026-12-29 12:46:00+00:00",
+        "Average": 31.055125966575204,
+        "Minimum": 31.055125966575204,
+        "Maximum": 31.055125966575204,
+        "Unit": "Percent"
+      },
+      {
+        "Timestamp": "2026-12-29 12:47:00+00:00",
+        "Average": 54.58515283842795,
+        "Minimum": 54.58515283842795,
+        "Maximum": 54.58515283842795,
+        "Unit": "Percent"
+      },
+      {
+        "Timestamp": "2026-12-29 12:48:00+00:00",
+        "Average": 55.20531038393542,
+        "Minimum": 55.20531038393542,
+        "Maximum": 55.20531038393542,
+        "Unit": "Percent"
+      },
+      {
+        "Timestamp": "2026-12-29 12:49:00+00:00",
+        "Average": 67.02035513209181,
+        "Minimum": 67.02035513209181,
+        "Maximum": 67.02035513209181,
+        "Unit": "Percent"
+      },
+      {
+        "Timestamp": "2026-12-29 12:50:00+00:00",
+        "Average": 73.86221294363256,
+        "Minimum": 73.86221294363256,
+        "Maximum": 73.86221294363256,
+        "Unit": "Percent"
+      }
+    ],
+    "CPUCreditBalance": [
+      {
+        "Timestamp": "2026-12-29 12:41:00+00:00",
+        "Average": 17.231086016666666,
+        "Minimum": 17.231086016666666,
+        "Maximum": 17.231086016666666,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-29 12:46:00+00:00",
+        "Average": 14.031913283333333,
+        "Minimum": 14.031913283333333,
+        "Maximum": 14.031913283333333,
+        "Unit": "Count"
+      }
+    ],
+    "CPUCreditUsage": [
+      {
+        "Timestamp": "2026-12-29 12:41:00+00:00",
+        "Average": 3.1108248166666668,
+        "Minimum": 3.1108248166666668,
+        "Maximum": 3.1108248166666668,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-29 12:46:00+00:00",
+        "Average": 5.199866066666667,
+        "Minimum": 5.199866066666667,
+        "Maximum": 5.199866066666667,
+        "Unit": "Count"
+      }
+    ],
+    "CPUSurplusCreditBalance": [
+      {
+        "Timestamp": "2026-12-29 12:41:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-29 12:46:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Count"
+      }
+    ],
+    "CPUSurplusCreditsCharged": [
+      {
+        "Timestamp": "2026-12-29 12:41:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-29 12:46:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Count"
+      }
+    ],
+    "FreeableMemory": [
+      {
+        "Timestamp": "2026-12-29 12:41:00+00:00",
+        "Average": 992735232.0,
+        "Minimum": 992735232.0,
+        "Maximum": 992735232.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:42:00+00:00",
+        "Average": 989298688.0,
+        "Minimum": 989298688.0,
+        "Maximum": 989298688.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:43:00+00:00",
+        "Average": 966619136.0,
+        "Minimum": 966619136.0,
+        "Maximum": 966619136.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:44:00+00:00",
+        "Average": 986337280.0,
+        "Minimum": 986337280.0,
+        "Maximum": 986337280.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:45:00+00:00",
+        "Average": 985567232.0,
+        "Minimum": 985567232.0,
+        "Maximum": 985567232.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:46:00+00:00",
+        "Average": 979173376.0,
+        "Minimum": 979173376.0,
+        "Maximum": 979173376.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:47:00+00:00",
+        "Average": 938090496.0,
+        "Minimum": 938090496.0,
+        "Maximum": 938090496.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:48:00+00:00",
+        "Average": 867262464.0,
+        "Minimum": 867262464.0,
+        "Maximum": 867262464.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:49:00+00:00",
+        "Average": 979648512.0,
+        "Minimum": 979648512.0,
+        "Maximum": 979648512.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:50:00+00:00",
+        "Average": 927703040.0,
+        "Minimum": 927703040.0,
+        "Maximum": 927703040.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:51:00+00:00",
+        "Average": 854233088.0,
+        "Minimum": 854233088.0,
+        "Maximum": 854233088.0,
+        "Unit": "Bytes"
+      }
+    ],
+    "SwapUsage": [
+      {
+        "Timestamp": "2026-12-29 12:41:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:42:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:43:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:44:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:45:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:46:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:47:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:48:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:49:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:50:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:51:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Bytes"
+      }
+    ],
+    "DatabaseConnections": [
+      {
+        "Timestamp": "2026-12-29 12:41:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-29 12:42:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-29 12:43:00+00:00",
+        "Average": 10.0,
+        "Minimum": 10.0,
+        "Maximum": 10.0,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-29 12:44:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-29 12:45:00+00:00",
+        "Average": 1.0,
+        "Minimum": 1.0,
+        "Maximum": 1.0,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-29 12:46:00+00:00",
+        "Average": 5.0,
+        "Minimum": 5.0,
+        "Maximum": 5.0,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-29 12:47:00+00:00",
+        "Average": 25.0,
+        "Minimum": 25.0,
+        "Maximum": 25.0,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-29 12:48:00+00:00",
+        "Average": 50.0,
+        "Minimum": 50.0,
+        "Maximum": 50.0,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-29 12:49:00+00:00",
+        "Average": 1.0,
+        "Minimum": 1.0,
+        "Maximum": 1.0,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-29 12:50:00+00:00",
+        "Average": 10.0,
+        "Minimum": 10.0,
+        "Maximum": 10.0,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-29 12:51:00+00:00",
+        "Average": 25.0,
+        "Minimum": 25.0,
+        "Maximum": 25.0,
+        "Unit": "Count"
+      }
+    ],
+    "ReadIOPS": [
+      {
+        "Timestamp": "2026-12-29 12:41:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Count/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:42:00+00:00",
+        "Average": 0.04995919998667755,
+        "Minimum": 0.04995919998667755,
+        "Maximum": 0.04995919998667755,
+        "Unit": "Count/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:43:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Count/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:44:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Count/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:45:00+00:00",
+        "Average": 0.20003333888981498,
+        "Minimum": 0.20003333888981498,
+        "Maximum": 0.20003333888981498,
+        "Unit": "Count/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:46:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Count/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:47:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Count/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:48:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Count/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:49:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Count/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:50:00+00:00",
+        "Average": 0.20008670423850336,
+        "Minimum": 0.20008670423850336,
+        "Maximum": 0.20008670423850336,
+        "Unit": "Count/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:51:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Count/Second"
+      }
+    ],
+    "WriteIOPS": [
+      {
+        "Timestamp": "2026-12-29 12:41:00+00:00",
+        "Average": 0.8175523483774089,
+        "Minimum": 0.8175523483774089,
+        "Maximum": 0.8175523483774089,
+        "Unit": "Count/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:42:00+00:00",
+        "Average": 1.3155922663158421,
+        "Minimum": 1.3155922663158421,
+        "Maximum": 1.3155922663158421,
+        "Unit": "Count/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:43:00+00:00",
+        "Average": 0.9334111175931328,
+        "Minimum": 0.9334111175931328,
+        "Maximum": 0.9334111175931328,
+        "Unit": "Count/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:44:00+00:00",
+        "Average": 1.6173405585660692,
+        "Minimum": 1.6173405585660692,
+        "Maximum": 1.6173405585660692,
+        "Unit": "Count/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:45:00+00:00",
+        "Average": 24.37072845474246,
+        "Minimum": 24.37072845474246,
+        "Maximum": 24.37072845474246,
+        "Unit": "Count/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:46:00+00:00",
+        "Average": 146.31017824421122,
+        "Minimum": 146.31017824421122,
+        "Maximum": 146.31017824421122,
+        "Unit": "Count/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:47:00+00:00",
+        "Average": 264.8705388383485,
+        "Minimum": 264.8705388383485,
+        "Maximum": 264.8705388383485,
+        "Unit": "Count/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:48:00+00:00",
+        "Average": 253.42260417707604,
+        "Minimum": 253.42260417707604,
+        "Maximum": 253.42260417707604,
+        "Unit": "Count/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:49:00+00:00",
+        "Average": 118.56357273787702,
+        "Minimum": 118.56357273787702,
+        "Maximum": 118.56357273787702,
+        "Unit": "Count/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:50:00+00:00",
+        "Average": 16.873978724113783,
+        "Minimum": 16.873978724113783,
+        "Maximum": 16.873978724113783,
+        "Unit": "Count/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:51:00+00:00",
+        "Average": 2.2480891242443923,
+        "Minimum": 2.2480891242443923,
+        "Maximum": 2.2480891242443923,
+        "Unit": "Count/Second"
+      }
+    ],
+    "ReadLatency": [
+      {
+        "Timestamp": "2026-12-29 12:41:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Seconds"
+      },
+      {
+        "Timestamp": "2026-12-29 12:42:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Seconds"
+      },
+      {
+        "Timestamp": "2026-12-29 12:43:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Seconds"
+      },
+      {
+        "Timestamp": "2026-12-29 12:44:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Seconds"
+      },
+      {
+        "Timestamp": "2026-12-29 12:45:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Seconds"
+      },
+      {
+        "Timestamp": "2026-12-29 12:46:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Seconds"
+      },
+      {
+        "Timestamp": "2026-12-29 12:47:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Seconds"
+      },
+      {
+        "Timestamp": "2026-12-29 12:48:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Seconds"
+      },
+      {
+        "Timestamp": "2026-12-29 12:49:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Seconds"
+      },
+      {
+        "Timestamp": "2026-12-29 12:50:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Seconds"
+      },
+      {
+        "Timestamp": "2026-12-29 12:51:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Seconds"
+      }
+    ],
+    "WriteLatency": [
+      {
+        "Timestamp": "2026-12-29 12:41:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Seconds"
+      },
+      {
+        "Timestamp": "2026-12-29 12:42:00+00:00",
+        "Average": 0.0009128630705394191,
+        "Minimum": 0.0009128630705394191,
+        "Maximum": 0.0009128630705394191,
+        "Unit": "Seconds"
+      },
+      {
+        "Timestamp": "2026-12-29 12:43:00+00:00",
+        "Average": 0.0008988764044943821,
+        "Minimum": 0.0008988764044943821,
+        "Maximum": 0.0008988764044943821,
+        "Unit": "Seconds"
+      },
+      {
+        "Timestamp": "2026-12-29 12:44:00+00:00",
+        "Average": 0.0004205607476635514,
+        "Minimum": 0.0004205607476635514,
+        "Maximum": 0.0004205607476635514,
+        "Unit": "Seconds"
+      },
+      {
+        "Timestamp": "2026-12-29 12:45:00+00:00",
+        "Average": 0.0033520950594121326,
+        "Minimum": 0.0033520950594121326,
+        "Maximum": 0.0033520950594121326,
+        "Unit": "Seconds"
+      },
+      {
+        "Timestamp": "2026-12-29 12:46:00+00:00",
+        "Average": 0.0008932081240445512,
+        "Minimum": 0.0008932081240445512,
+        "Maximum": 0.0008932081240445512,
+        "Unit": "Seconds"
+      },
+      {
+        "Timestamp": "2026-12-29 12:47:00+00:00",
+        "Average": 0.0010864063629790312,
+        "Minimum": 0.0010864063629790312,
+        "Maximum": 0.0010864063629790312,
+        "Unit": "Seconds"
+      },
+      {
+        "Timestamp": "2026-12-29 12:48:00+00:00",
+        "Average": 0.0009283802311157537,
+        "Minimum": 0.0009283802311157537,
+        "Maximum": 0.0009283802311157537,
+        "Unit": "Seconds"
+      },
+      {
+        "Timestamp": "2026-12-29 12:49:00+00:00",
+        "Average": 0.00095303300013693,
+        "Minimum": 0.00095303300013693,
+        "Maximum": 0.00095303300013693,
+        "Unit": "Seconds"
+      },
+      {
+        "Timestamp": "2026-12-29 12:50:00+00:00",
+        "Average": 0.0009896729776247848,
+        "Minimum": 0.0009896729776247848,
+        "Maximum": 0.0009896729776247848,
+        "Unit": "Seconds"
+      },
+      {
+        "Timestamp": "2026-12-29 12:51:00+00:00",
+        "Average": 0.0008454106280193236,
+        "Minimum": 0.0008454106280193236,
+        "Maximum": 0.0008454106280193236,
+        "Unit": "Seconds"
+      }
+    ],
+    "ReadThroughput": [
+      {
+        "Timestamp": "2026-12-29 12:41:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:42:00+00:00",
+        "Average": 409.2657662908625,
+        "Minimum": 409.2657662908625,
+        "Maximum": 409.2657662908625,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:43:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:44:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:45:00+00:00",
+        "Average": 4369.430785898825,
+        "Minimum": 4369.430785898825,
+        "Maximum": 4369.430785898825,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:46:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:47:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:48:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:49:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:50:00+00:00",
+        "Average": 4370.960749658185,
+        "Minimum": 4370.960749658185,
+        "Maximum": 4370.960749658185,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:51:00+00:00",
+        "Average": 0.0,
+        "Minimum": 0.0,
+        "Maximum": 0.0,
+        "Unit": "Bytes/Second"
+      }
+    ],
+    "WriteThroughput": [
+      {
+        "Timestamp": "2026-12-29 12:41:00+00:00",
+        "Average": 10387.613454351307,
+        "Minimum": 10387.613454351307,
+        "Maximum": 10387.613454351307,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:42:00+00:00",
+        "Average": 18826.225249379673,
+        "Minimum": 18826.225249379673,
+        "Maximum": 18826.225249379673,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:43:00+00:00",
+        "Average": 12835.202933577799,
+        "Minimum": 12835.202933577799,
+        "Maximum": 12835.202933577799,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:44:00+00:00",
+        "Average": 19397.432049358013,
+        "Minimum": 19397.432049358013,
+        "Maximum": 19397.432049358013,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:45:00+00:00",
+        "Average": 2327677.7064755396,
+        "Minimum": 2327677.7064755396,
+        "Maximum": 2327677.7064755396,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:46:00+00:00",
+        "Average": 1340155.5222388806,
+        "Minimum": 1340155.5222388806,
+        "Maximum": 1340155.5222388806,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:47:00+00:00",
+        "Average": 2487846.712652871,
+        "Minimum": 2487846.712652871,
+        "Maximum": 2487846.712652871,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:48:00+00:00",
+        "Average": 2263677.686913942,
+        "Minimum": 2263677.686913942,
+        "Maximum": 2263677.686913942,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:49:00+00:00",
+        "Average": 1096502.9744546833,
+        "Minimum": 1096502.9744546833,
+        "Maximum": 1096502.9744546833,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:50:00+00:00",
+        "Average": 1972327.7420215427,
+        "Minimum": 1972327.7420215427,
+        "Maximum": 1972327.7420215427,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:51:00+00:00",
+        "Average": 104980.16553699602,
+        "Minimum": 104980.16553699602,
+        "Maximum": 104980.16553699602,
+        "Unit": "Bytes/Second"
+      }
+    ],
+    "DiskQueueDepth": [
+      {
+        "Timestamp": "2026-12-29 12:41:00+00:00",
+        "Average": 0.0005673001518362171,
+        "Minimum": 0.0005673001518362171,
+        "Maximum": 0.0005673001518362171,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-29 12:42:00+00:00",
+        "Average": 0.000882583137666317,
+        "Minimum": 0.000882583137666317,
+        "Maximum": 0.000882583137666317,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-29 12:43:00+00:00",
+        "Average": 0.0005333777814817901,
+        "Minimum": 0.0005333777814817901,
+        "Maximum": 0.0005333777814817901,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-29 12:44:00+00:00",
+        "Average": 0.0009338002334500584,
+        "Minimum": 0.0009338002334500584,
+        "Maximum": 0.0009338002334500584,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-29 12:45:00+00:00",
+        "Average": 0.09210614040936062,
+        "Minimum": 0.09210614040936062,
+        "Maximum": 0.09210614040936062,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-29 12:46:00+00:00",
+        "Average": 0.1253727365106865,
+        "Minimum": 0.1253727365106865,
+        "Maximum": 0.1253727365106865,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-29 12:47:00+00:00",
+        "Average": 0.2510913392648872,
+        "Minimum": 0.2510913392648872,
+        "Maximum": 0.2510913392648872,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-29 12:48:00+00:00",
+        "Average": 0.24016521768095667,
+        "Minimum": 0.24016521768095667,
+        "Maximum": 0.24016521768095667,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-29 12:49:00+00:00",
+        "Average": 0.11284597823732316,
+        "Minimum": 0.11284597823732316,
+        "Maximum": 0.11284597823732316,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-29 12:50:00+00:00",
+        "Average": 0.03703333166591633,
+        "Minimum": 0.03703333166591633,
+        "Maximum": 0.03703333166591633,
+        "Unit": "Count"
+      },
+      {
+        "Timestamp": "2026-12-29 12:51:00+00:00",
+        "Average": 0.0015154543032240874,
+        "Minimum": 0.0015154543032240874,
+        "Maximum": 0.0015154543032240874,
+        "Unit": "Count"
+      }
+    ],
+    "FreeStorageSpace": [
+      {
+        "Timestamp": "2026-12-29 12:41:00+00:00",
+        "Average": 19264614400.0,
+        "Minimum": 19264614400.0,
+        "Maximum": 19264614400.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:42:00+00:00",
+        "Average": 19264737280.0,
+        "Minimum": 19264737280.0,
+        "Maximum": 19264737280.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:43:00+00:00",
+        "Average": 19264573440.0,
+        "Minimum": 19264573440.0,
+        "Maximum": 19264573440.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:44:00+00:00",
+        "Average": 19264573440.0,
+        "Minimum": 19264573440.0,
+        "Maximum": 19264573440.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:45:00+00:00",
+        "Average": 19196993536.0,
+        "Minimum": 19196993536.0,
+        "Maximum": 19196993536.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:46:00+00:00",
+        "Average": 19195830272.0,
+        "Minimum": 19195830272.0,
+        "Maximum": 19195830272.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:47:00+00:00",
+        "Average": 19193987072.0,
+        "Minimum": 19193987072.0,
+        "Maximum": 19193987072.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:48:00+00:00",
+        "Average": 19193962496.0,
+        "Minimum": 19193962496.0,
+        "Maximum": 19193962496.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:49:00+00:00",
+        "Average": 19193741312.0,
+        "Minimum": 19193741312.0,
+        "Maximum": 19193741312.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:50:00+00:00",
+        "Average": 19105480704.0,
+        "Minimum": 19105480704.0,
+        "Maximum": 19105480704.0,
+        "Unit": "Bytes"
+      },
+      {
+        "Timestamp": "2026-12-29 12:51:00+00:00",
+        "Average": 19127345152.0,
+        "Minimum": 19127345152.0,
+        "Maximum": 19127345152.0,
+        "Unit": "Bytes"
+      }
+    ],
+    "NetworkReceiveThroughput": [
+      {
+        "Timestamp": "2026-12-29 12:41:00+00:00",
+        "Average": 1819.8655164934175,
+        "Minimum": 1819.8655164934175,
+        "Maximum": 1819.8655164934175,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:42:00+00:00",
+        "Average": 195347.36053288926,
+        "Minimum": 195347.36053288926,
+        "Maximum": 195347.36053288926,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:43:00+00:00",
+        "Average": 734875.5417027802,
+        "Minimum": 734875.5417027802,
+        "Maximum": 734875.5417027802,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:44:00+00:00",
+        "Average": 731447.8216649715,
+        "Minimum": 731447.8216649715,
+        "Maximum": 731447.8216649715,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:45:00+00:00",
+        "Average": 500193.67852498917,
+        "Minimum": 500193.67852498917,
+        "Maximum": 500193.67852498917,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:46:00+00:00",
+        "Average": 390895.90725101193,
+        "Minimum": 390895.90725101193,
+        "Maximum": 390895.90725101193,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:47:00+00:00",
+        "Average": 762310.705656919,
+        "Minimum": 762310.705656919,
+        "Maximum": 762310.705656919,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:48:00+00:00",
+        "Average": 700153.937112784,
+        "Minimum": 700153.937112784,
+        "Maximum": 700153.937112784,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:49:00+00:00",
+        "Average": 264830.69770542067,
+        "Minimum": 264830.69770542067,
+        "Maximum": 264830.69770542067,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:50:00+00:00",
+        "Average": 274226.17598505947,
+        "Minimum": 274226.17598505947,
+        "Maximum": 274226.17598505947,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:51:00+00:00",
+        "Average": 139514.03830141548,
+        "Minimum": 139514.03830141548,
+        "Maximum": 139514.03830141548,
+        "Unit": "Bytes/Second"
+      }
+    ],
+    "NetworkTransmitThroughput": [
+      {
+        "Timestamp": "2026-12-29 12:41:00+00:00",
+        "Average": 16967.630520748167,
+        "Minimum": 16967.630520748167,
+        "Maximum": 16967.630520748167,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:42:00+00:00",
+        "Average": 308819.00083263946,
+        "Minimum": 308819.00083263946,
+        "Maximum": 308819.00083263946,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:43:00+00:00",
+        "Average": 1127948.6632442162,
+        "Minimum": 1127948.6632442162,
+        "Maximum": 1127948.6632442162,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:44:00+00:00",
+        "Average": 1121546.3260916686,
+        "Minimum": 1121546.3260916686,
+        "Maximum": 1121546.3260916686,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:45:00+00:00",
+        "Average": 765516.3204747775,
+        "Minimum": 765516.3204747775,
+        "Maximum": 765516.3204747775,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:46:00+00:00",
+        "Average": 566046.5743840887,
+        "Minimum": 566046.5743840887,
+        "Maximum": 566046.5743840887,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:47:00+00:00",
+        "Average": 1101483.3791552112,
+        "Minimum": 1101483.3791552112,
+        "Maximum": 1101483.3791552112,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:48:00+00:00",
+        "Average": 987762.4741855973,
+        "Minimum": 987762.4741855973,
+        "Maximum": 987762.4741855973,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:49:00+00:00",
+        "Average": 392509.8065354685,
+        "Minimum": 392509.8065354685,
+        "Maximum": 392509.8065354685,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:50:00+00:00",
+        "Average": 443662.7703389972,
+        "Minimum": 443662.7703389972,
+        "Maximum": 443662.7703389972,
+        "Unit": "Bytes/Second"
+      },
+      {
+        "Timestamp": "2026-12-29 12:51:00+00:00",
+        "Average": 637335.8867610325,
+        "Minimum": 637335.8867610325,
+        "Maximum": 637335.8867610325,
+        "Unit": "Bytes/Second"
+      }
+    ]
+  }
+}

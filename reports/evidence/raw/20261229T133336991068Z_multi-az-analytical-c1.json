@@ -1,0 +1,39 @@
+{
+  "label": "multi-az-analytical-c1",
+  "started_at": "2026-12-29T13:33:36.991068+00:00",
+  "configuration": {
+    "workload": "analytical",
+    "mode": "persistent",
+    "target": "primary",
+    "concurrency": 1,
+    "duration": 30,
+    "pool_size": 10,
+    "label": "multi-az-analytical-c1"
+  },
+  "elapsed_seconds": 30.04,
+  "successful_transactions": 313,
+  "failed_transactions": 0,
+  "tps": 10.419,
+  "error_rate_pct": 0.0,
+  "transaction_latency": {
+    "count": 313,
+    "mean_ms": 95.964,
+    "p50_ms": 90.322,
+    "p95_ms": 128.899,
+    "p99_ms": 166.945,
+    "max_ms": 238.248
+  },
+  "connection_acquisition": {
+    "count": 1,
+    "mean_ms": 75.18,
+    "p50_ms": 75.18,
+    "p95_ms": 75.18,
+    "p99_ms": 75.18,
+    "max_ms": 75.18
+  },
+  "errors": {},
+  "runner": {
+    "mean_cpu_pct": 0.85,
+    "max_memory_pct": 21.6
+  }
+}

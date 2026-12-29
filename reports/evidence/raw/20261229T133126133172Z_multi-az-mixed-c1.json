@@ -1,0 +1,39 @@
+{
+  "label": "multi-az-mixed-c1",
+  "started_at": "2026-12-29T13:31:26.133172+00:00",
+  "configuration": {
+    "workload": "mixed",
+    "mode": "persistent",
+    "target": "primary",
+    "concurrency": 1,
+    "duration": 30,
+    "pool_size": 10,
+    "label": "multi-az-mixed-c1"
+  },
+  "elapsed_seconds": 30.004,
+  "successful_transactions": 8943,
+  "failed_transactions": 0,
+  "tps": 298.063,
+  "error_rate_pct": 0.0,
+  "transaction_latency": {
+    "count": 8943,
+    "mean_ms": 3.351,
+    "p50_ms": 2.529,
+    "p95_ms": 6.433,
+    "p99_ms": 9.046,
+    "max_ms": 68.578
+  },
+  "connection_acquisition": {
+    "count": 1,
+    "mean_ms": 64.473,
+    "p50_ms": 64.473,
+    "p95_ms": 64.473,
+    "p99_ms": 64.473,
+    "max_ms": 64.473
+  },
+  "errors": {},
+  "runner": {
+    "mean_cpu_pct": 9.31,
+    "max_memory_pct": 21.6
+  }
+}

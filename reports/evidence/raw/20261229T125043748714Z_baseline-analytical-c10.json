@@ -1,0 +1,39 @@
+{
+  "label": "baseline-analytical-c10",
+  "started_at": "2026-12-29T12:50:43.748714+00:00",
+  "configuration": {
+    "workload": "analytical",
+    "mode": "persistent",
+    "target": "primary",
+    "concurrency": 10,
+    "duration": 30,
+    "pool_size": 10,
+    "label": "baseline-analytical-c10"
+  },
+  "elapsed_seconds": 30.429,
+  "successful_transactions": 440,
+  "failed_transactions": 0,
+  "tps": 14.46,
+  "error_rate_pct": 0.0,
+  "transaction_latency": {
+    "count": 440,
+    "mean_ms": 689.96,
+    "p50_ms": 659.601,
+    "p95_ms": 994.747,
+    "p99_ms": 1595.944,
+    "max_ms": 1861.193
+  },
+  "connection_acquisition": {
+    "count": 10,
+    "mean_ms": 232.654,
+    "p50_ms": 233.268,
+    "p95_ms": 263.116,
+    "p99_ms": 263.116,
+    "max_ms": 263.116
+  },
+  "errors": {},
+  "runner": {
+    "mean_cpu_pct": 1.54,
+    "max_memory_pct": 22.0
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "label": "medium-read-direct",
+  "started_at": "2026-12-29T14:27:53.855544+00:00",
+  "configuration": {
+    "workload": "read",
+    "mode": "direct",
+    "target": "primary",
+    "concurrency": 10,
+    "duration": 10,
+    "pool_size": 10,
+    "label": "medium-read-direct"
+  },
+  "elapsed_seconds": 10.117,
+  "successful_transactions": 456,
+  "failed_transactions": 0,
+  "tps": 45.074,
+  "error_rate_pct": 0.0,
+  "transaction_latency": {
+    "count": 456,
+    "mean_ms": 220.219,
+    "p50_ms": 210.064,
+    "p95_ms": 372.549,
+    "p99_ms": 469.894,
+    "max_ms": 605.573
+  },
+  "connection_acquisition": {
+    "count": 456,
+    "mean_ms": 201.908,
+    "p50_ms": 193.734,
+    "p95_ms": 345.003,
+    "p99_ms": 457.204,
+    "max_ms": 579.721
+  },
+  "errors": {},
+  "runner": {
+    "mean_cpu_pct": 47.58,
+    "max_memory_pct": 22.8
+  }
+}

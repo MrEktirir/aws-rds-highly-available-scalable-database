@@ -1,0 +1,39 @@
+{
+  "label": "warmup-baseline-analytical-c10",
+  "started_at": "2026-12-29T12:50:32.897913+00:00",
+  "configuration": {
+    "workload": "read",
+    "mode": "persistent",
+    "target": "primary",
+    "concurrency": 10,
+    "duration": 10,
+    "pool_size": 10,
+    "label": "warmup-baseline-analytical-c10"
+  },
+  "elapsed_seconds": 10.014,
+  "successful_transactions": 27445,
+  "failed_transactions": 0,
+  "tps": 2740.538,
+  "error_rate_pct": 0.0,
+  "transaction_latency": {
+    "count": 27445,
+    "mean_ms": 3.643,
+    "p50_ms": 3.349,
+    "p95_ms": 4.757,
+    "p99_ms": 8.276,
+    "max_ms": 253.383
+  },
+  "connection_acquisition": {
+    "count": 10,
+    "mean_ms": 239.722,
+    "p50_ms": 243.707,
+    "p95_ms": 246.806,
+    "p99_ms": 246.806,
+    "max_ms": 246.806
+  },
+  "errors": {},
+  "runner": {
+    "mean_cpu_pct": 67.83,
+    "max_memory_pct": 22.0
+  }
+}

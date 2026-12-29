@@ -1,0 +1,39 @@
+{
+  "label": "warmup-multi-az-mixed-c10",
+  "started_at": "2026-12-29T13:31:58.709886+00:00",
+  "configuration": {
+    "workload": "read",
+    "mode": "persistent",
+    "target": "primary",
+    "concurrency": 10,
+    "duration": 10,
+    "pool_size": 10,
+    "label": "warmup-multi-az-mixed-c10"
+  },
+  "elapsed_seconds": 10.015,
+  "successful_transactions": 26114,
+  "failed_transactions": 0,
+  "tps": 2607.612,
+  "error_rate_pct": 0.0,
+  "transaction_latency": {
+    "count": 26114,
+    "mean_ms": 3.828,
+    "p50_ms": 3.515,
+    "p95_ms": 5.159,
+    "p99_ms": 8.693,
+    "max_ms": 230.932
+  },
+  "connection_acquisition": {
+    "count": 10,
+    "mean_ms": 201.295,
+    "p50_ms": 197.864,
+    "p95_ms": 226.917,
+    "p99_ms": 226.917,
+    "max_ms": 226.917
+  },
+  "errors": {},
+  "runner": {
+    "mean_cpu_pct": 67.78,
+    "max_memory_pct": 21.7
+  }
+}
