@@ -36,7 +36,7 @@ All names, organizations, assets, and transactions are synthetic. JLIS is a demo
 
 The experiment runner and database infrastructure were deployed in **AWS eu-central-1 (Frankfurt)**, with PostgreSQL **16.16** and Terraform.
 
-\`\`\`text
+```text
 GitHub Codespaces / operator
           |
           | AWS Systems Manager Session Manager (no inbound SSH)
@@ -69,7 +69,7 @@ GitHub Codespaces / operator
 |  Supporting services: IAM, Secrets Manager, CloudWatch Logs, |
 |  CloudWatch metrics/alarms, RDS Database Insights Standard  |
 +--------------------------------------------------------------+
-\`\`\`
+```
 
 **Important distinctions:**
 
@@ -97,18 +97,18 @@ GitHub Codespaces / operator
 
 ## 4. Synthetic database and data model
 
-The database uses eight related tables under the \`jlis\` schema. Seed data is generated on the database with SQL \`generate_series\`, avoiding the transfer of a large dataset from the development environment.
+The database uses eight related tables under the `jlis` schema. Seed data is generated on the database with SQL `generate_series`, avoiding the transfer of a large dataset from the development environment.
 
 | Table | Records | Purpose |
 |---|---:|---|
-| \`service_branches\` | 3 | Fictional land, air, and naval branches |
-| \`organizational_units\` | 300 | Administrative organizations |
-| \`asset_categories\` | 30 | Equipment and supply categories |
-| \`assets\` | 49,667 | Asset identity, status, cost, and ownership |
-| \`inventory\` | 100,000 | Inventory quantities and reorder thresholds |
-| \`maintenance_records\` | 200,000 | Maintenance history, cost, and duration |
-| \`asset_status_history\` | 250,000 | Asset lifecycle changes |
-| \`logistics_transactions\` | 400,000 | Receipts, issues, and adjustments |
+| `service_branches` | 3 | Fictional land, air, and naval branches |
+| `organizational_units` | 300 | Administrative organizations |
+| `asset_categories` | 30 | Equipment and supply categories |
+| `assets` | 49,667 | Asset identity, status, cost, and ownership |
+| `inventory` | 100,000 | Inventory quantities and reorder thresholds |
+| `maintenance_records` | 200,000 | Maintenance history, cost, and duration |
+| `asset_status_history` | 250,000 | Asset lifecycle changes |
+| `logistics_transactions` | 400,000 | Receipts, issues, and adjustments |
 | **Total** | **1,000,000** | **Synthetic rows** |
 
 The design includes primary keys, foreign keys, checks, and distinct database roles. Data validation checked row totals and domain invariants before the experiments. The initial database size was approximately **130 MB**; this is a million-row relational test dataset, **not** a terabyte-scale storage benchmark.
@@ -188,7 +188,7 @@ The same 50-client analytical query was measured against the Multi-AZ primary be
 
 Measured throughput changed by approximately **−1.8%** and p95 latency by **−2.3%**. This does **not** demonstrate that extra memory is useless; it shows no meaningful throughput gain for this query in these two short runs.
 
-The classes differ in characteristics beyond memory, and the runs had different warm-up conditions. No medium-instance CloudWatch window was captured. A controlled experiment with more repetitions, \`EXPLAIN (ANALYZE, BUFFERS)\`, and query/index optimization would be needed for a stronger causal conclusion.
+The classes differ in characteristics beyond memory, and the runs had different warm-up conditions. No medium-instance CloudWatch window was captured. A controlled experiment with more repetitions, `EXPLAIN (ANALYZE, BUFFERS)`, and query/index optimization would be needed for a stronger causal conclusion.
 
 ### 6.4 Connections: local reuse mattered most for short reads
 
@@ -218,12 +218,12 @@ During the lab, a failover was requested and AWS event information indicated com
 
 ### Read Replica: intentionally not completed
 
-The proposed asynchronous read replica was not deployed. AWS rejected the \`CreateDBInstanceReadReplica\` request with this configuration because the PostgreSQL source had **RDS-managed master password management** enabled:
+The proposed asynchronous read replica was not deployed. AWS rejected the `CreateDBInstanceReadReplica` request with this configuration because the PostgreSQL source had **RDS-managed master password management** enabled:
 
-\`\`\`text
+```text
 Creating read replicas for source instance with engine postgres
 where ManageMasterUserPassword is enabled is not supported.
-\`\`\`
+```
 
 The project retained the existing credential-management approach rather than changing authentication and potentially exposing credentials in Terraform state merely to finish the replica experiment. **No replica-lag or read-scaling measurements were made.** The unsuccessful creation request is a documented experiment boundary, not a completed horizontal-scaling result.
 
@@ -234,8 +234,8 @@ The environment emphasized reducing database exposure:
 1. **Private database:** the RDS primary was not publicly accessible. Two private subnets covered distinct Availability Zones.
 2. **No inbound SSH:** operator access to the EC2 runner used Systems Manager Session Manager.
 3. **Restrictive security groups:** the runner could reach PostgreSQL on TCP 5432; Proxy and RDS accepted that traffic only from approved security-group sources.
-4. **TLS:** clients used certificate validation (\`sslmode=verify-full\`) for database connections; RDS configuration set \`rds.force_ssl=1\`.
-5. **Secrets:** RDS managed the master secret. Separate \`app_user\` and \`readonly_user\` secrets were handled through Secrets Manager rather than placed in checked-in Terraform variables.
+4. **TLS:** clients used certificate validation (`sslmode=verify-full`) for database connections; RDS configuration set `rds.force_ssl=1`.
+5. **Secrets:** RDS managed the master secret. Separate `app_user` and `readonly_user` secrets were handled through Secrets Manager rather than placed in checked-in Terraform variables.
 6. **Least-privilege database roles:** the application role could perform workload DML but not schema changes; the read-only role was restricted to SELECT.
 7. **Encryption at rest:** RDS storage and the runner root volume were encrypted.
 
@@ -268,7 +268,7 @@ Read the [full findings](docs/findings.md) before interpreting the tables as gen
 
 ## 10. Reproducing the lab
 
-> **Cost and destruction warning:** Deploying RDS, Multi-AZ, EC2, and especially a temporary RDS Proxy incurs AWS charges. The Terraform configuration uses **\`skip_final_snapshot = true\`** and **\`delete_automated_backups = true\`**. Do not treat the cleanup configuration as suitable for a database containing important data.
+> **Cost and destruction warning:** Deploying RDS, Multi-AZ, EC2, and especially a temporary RDS Proxy incurs AWS charges. The Terraform configuration uses **`skip_final_snapshot = true`** and **`delete_automated_backups = true`**. Do not treat the cleanup configuration as suitable for a database containing important data.
 
 ### Prerequisites
 
@@ -280,7 +280,7 @@ Read the [full findings](docs/findings.md) before interpreting the tables as gen
 
 ### Step A — Review and deploy the baseline
 
-\`\`\`bash
+```bash
 git clone https://github.com/MrEktirir/aws-rds-highly-available-scalable-database.git
 cd aws-rds-highly-available-scalable-database
 
@@ -290,33 +290,33 @@ cp infrastructure/terraform.tfvars.example infrastructure/terraform.tfvars
 terraform -chdir=infrastructure init
 terraform -chdir=infrastructure validate
 terraform -chdir=infrastructure plan
-\`\`\`
+```
 
-Inspect the plan before applying. For the original experimental sequence, deploy with \`enable_multi_az = false\`, \`enable_read_replica = false\`, and \`enable_rds_proxy = false\`. The default example is a starting point, **not** an instruction to apply without checking resources and costs.
+Inspect the plan before applying. For the original experimental sequence, deploy with `enable_multi_az = false`, `enable_read_replica = false`, and `enable_rds_proxy = false`. The default example is a starting point, **not** an instruction to apply without checking resources and costs.
 
 Deploy only after reviewing the plan:
 
-\`\`\`bash
+```bash
 terraform -chdir=infrastructure apply
-\`\`\`
+```
 
 ### Step B — Prepare the runner and database
 
-Use SSM to access the EC2 instance and copy the repository's [SQL](sql/), [scripts](scripts/), and [experiments](experiments/) directories into \`/opt/jlis\`. The EC2 user data initializes a Python virtual environment and PostgreSQL client tools.
+Use SSM to access the EC2 instance and copy the repository's [SQL](sql/), [scripts](scripts/), and [experiments](experiments/) directories into `/opt/jlis`. The EC2 user data initializes a Python virtual environment and PostgreSQL client tools.
 
 Then run the provided workflow **from the runner**, using its configured IAM instance role and private database connectivity:
 
-1. Apply [\`sql/01_schema.sql\`](sql/01_schema.sql).
+1. Apply [`sql/01_schema.sql`](sql/01_schema.sql).
 2. Generate [synthetic data](sql/02_seed_data.sql) and execute [validation](sql/03_validate_data.sql).
-3. Run [\`scripts/provision_credentials.py\`](scripts/provision_credentials.py) to create application/read-only PostgreSQL users and populate their Secrets Manager values.
+3. Run [`scripts/provision_credentials.py`](scripts/provision_credentials.py) to create application/read-only PostgreSQL users and populate their Secrets Manager values.
 4. Apply [database grants](sql/04_permissions.sql) and [verify](sql/05_validate_permissions.sql).
 5. Confirm that client TLS validation and read-only restrictions work before benchmarking.
 
-The repository's [\`scripts/run_sql.py\`](scripts/run_sql.py) invokes \`psql\` using the appropriate connection metadata; it does not embed passwords in command-line arguments. Follow the script and [findings](docs/findings.md) rather than assuming an arbitrary execution order.
+The repository's [`scripts/run_sql.py`](scripts/run_sql.py) invokes `psql` using the appropriate connection metadata; it does not embed passwords in command-line arguments. Follow the script and [findings](docs/findings.md) rather than assuming an arbitrary execution order.
 
 ### Step C — Benchmark in controlled stages
 
-\`\`\`bash
+```bash
 cd /opt/jlis
 
 # Single-AZ baseline matrix. Runs multiple tests and creates raw reports.
@@ -335,7 +335,7 @@ for mode in direct pool proxy; do
     --pool-size 10 --concurrency 10 \
     --duration 10 --label "medium-read-$mode"
 done
-\`\`\`
+```
 
 For each phase, record **instance class, Multi-AZ state, client count, connection mode, elapsed time, and failure count**. Do not compare the resulting numbers without also reading [methodology and caveats](docs/findings.md). The proxy requires valid application credentials and may not be ready immediately after Terraform finishes creating its control-plane resource.
 
@@ -343,17 +343,17 @@ For each phase, record **instance class, Multi-AZ state, client count, connectio
 
 Before destroying EC2, copy the benchmark output, validation results, and relevant CloudWatch extracts to safe storage. Check the evidence for credentials or private metadata **before** committing anything publicly.
 
-\`\`\`bash
+```bash
 terraform -chdir=infrastructure plan -destroy
 # Inspect the deletion plan and obtain any needed approval.
 terraform -chdir=infrastructure destroy
-\`\`\`
+```
 
 Verify all project-specific RDS instances, proxies, EC2 instances, alarms, security groups, storage, Secrets Manager secrets, and logs that matter to your account. Terraform's resource count alone does not establish that the account has zero residual cost.
 
 ## 11. Repository map
 
-\`\`\`text
+```text
 .
 ├── infrastructure/         # Terraform VPC, IAM, EC2, RDS, Proxy, alarms
 ├── sql/                    # Schema, synthetic data, integrity, privileges
@@ -366,9 +366,9 @@ Verify all project-specific RDS instances, proxies, EC2 instances, alarms, secur
 │   └── evidence/           # Baseline report and archived raw evidence
 ├── .gitignore              # Excludes local credentials, Terraform state
 └── README.md
-\`\`\`
+```
 
-The published summary deliberately retains the **failed early proxy attempt** rather than presenting only successful results. See [\`reports/summary.csv\`](reports/summary.csv) for all saved runs.
+The published summary deliberately retains the **failed early proxy attempt** rather than presenting only successful results. See [`reports/summary.csv`](reports/summary.csv) for all saved runs.
 
 ## 12. Cleanup outcome and remaining caveat
 
