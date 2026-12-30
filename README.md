@@ -36,40 +36,52 @@ All names, organizations, assets, and transactions are synthetic. JLIS is a demo
 
 The experiment runner and database infrastructure were deployed in **AWS eu-central-1 (Frankfurt)**, with PostgreSQL **16.16** and Terraform.
 
-```text
-GitHub Codespaces / operator
-          |
-          | AWS Systems Manager Session Manager (no inbound SSH)
-          v
-+--------------------------------------------------------------+
-| Dedicated VPC — 10.0.0.0/16                                  |
-|                                                              |
-|  Public subnet — Availability Zone A                         |
-|  +--------------------------------------------------------+  |
-|  | EC2 t4g.small — Python / psycopg benchmark runner      |  |
-|  | Instance role, SSM Agent, TLS certificate validation   |  |
-|  +----------------------+----------------------+----------+  |
-|                         |                      |             |
-|                    Direct TLS              TLS via proxy    |
-|                         |                      |             |
-|  Private database subnets (two Availability Zones)           |
-|  +----------------------v----+  +--------------v----------+  |
-|  | RDS PostgreSQL primary    |  | Temporary Amazon RDS    |  |
-|  | gp3 / encrypted / private |<-| Proxy                   |  |
-|  | Read/write endpoint       |  | Secrets Manager auth    |  |
-|  +------------+--------------+  +-------------------------+  |
-|               | synchronous Multi-AZ replication              |
-|               v                                               |
-|  +---------------------------+                               |
-|  | Standby in another AZ     |                               |
-|  | Automatic failover role   |                               |
-|  | NOT a read endpoint       |                               |
-|  +---------------------------+                               |
-|                                                              |
-|  Supporting services: IAM, Secrets Manager, CloudWatch Logs, |
-|  CloudWatch metrics/alarms, RDS Database Insights Standard  |
-+--------------------------------------------------------------+
+```mermaid
+flowchart TB
+    Operator["GitHub Codespaces / Operator"]
+    subgraph AWS["AWS Cloud - eu-central-1"]
+        subgraph VPC["VPC - 10.0.0.0/16"]
+            direction TB
+            IGW["Internet Gateway"]
+            subgraph Public["Public Subnet - AZ A - 10.0.1.0/24"]
+                EC2["EC2 t4g.small<br/>Python / psycopg / SSM Agent"]
+                Pool["Local psycopg connection pool"]
+            end
+            subgraph DB["Private DB Subnet Group - Two AZs"]
+                direction TB
+                Proxy["Temporary RDS Proxy<br/>Private endpoint / TLS"]
+                subgraph B["Private Subnet B - 10.0.3.0/24"]
+                    Primary["RDS PostgreSQL 16.16<br/>Primary - Read / Write<br/>db.t4g.small to db.t4g.medium"]
+                end
+                subgraph A["Private Subnet A - 10.0.2.0/24"]
+                    Standby["Multi-AZ Standby<br/>Failover only - No client reads"]
+                end
+            end
+            EC2 -->|"Direct TLS TCP 5432"| Primary
+            EC2 -->|"TLS TCP 5432"| Proxy
+            EC2 --- Pool
+            Pool -->|"Reused TLS connections"| Primary
+            Proxy -->|"TLS TCP 5432"| Primary
+            Primary -->|"Synchronous replication"| Standby
+            EC2 -->|"Outbound HTTPS"| IGW
+        end
+        SSM["AWS Systems Manager"]
+        Secrets["AWS Secrets Manager"]
+        KMS["AWS KMS"]
+        CW["Amazon CloudWatch<br/>Metrics / Logs / Alarms"]
+        DI["Database Insights Standard"]
+        IGW -->|"HTTPS 443"| SSM
+        EC2 -.->|"Retrieve credentials"| Secrets
+        Proxy -.->|"Application secret"| Secrets
+        Primary -.->|"Managed master secret"| Secrets
+        Primary -.->|"Encryption at rest"| KMS
+        Primary -->|"Metrics and logs"| CW
+        Primary -->|"Performance telemetry"| DI
+    end
+    Operator -->|"Session Manager - No inbound SSH"| SSM
 ```
+
+*Illustrative Multi-AZ topology: primary and standby roles can switch between Availability Zones. The proxy spans both private subnets; it is shown as a shared endpoint rather than a separate database instance.*
 
 **Important distinctions:**
 
